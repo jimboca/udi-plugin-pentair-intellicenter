@@ -1,0 +1,47 @@
+<editors>
+    <editor id="bool">
+        <range uom="2" subset="0,1" />
+    </editor>
+    <editor id="onoff">
+        <range uom="78" subset="0,1" />
+    </editor>
+    <editor id="cst">
+        <range uom="25" subset="0-3" nls="CST" />
+    </editor>
+    <editor id="icerr">
+        <range uom="25" subset="0-3" nls="ICERR" />
+    </editor>
+    <editor id="COUNT">
+        <range uom="56" min="0" max="2147483647" prec="0" />
+    </editor>
+    <editor id="TEMP_F">
+        <range uom="17" min="0" max="150" prec="1" />
+    </editor>
+    <editor id="watts">
+        <range uom="82" min="0" max="5000" prec="0" />
+    </editor>
+    <editor id="RPM">
+        <range uom="120" min="0" max="5000" prec="0" />
+    </editor>
+    <editor id="GPM">
+        <range uom="143" min="0" max="200" prec="1" />
+    </editor>
+    <editor id="PH">
+        <range uom="98" min="0" max="14" prec="1" />
+    </editor>
+    <editor id="HTMODE">
+        <range uom="25" subset="0-7" nls="HTMODE" />
+    </editor>
+    <editor id="LFX">
+        <range uom="25" subset="0-10" nls="LFX" />
+    </editor>
+    <editor id="CLIMP">
+        <range uom="25" subset="0-3" nls="CLIMP" />
+    </editor>
+    <editor id="PMPSEL">
+        <range uom="25" subset="0,1" nls="PMPSEL" />
+    </editor>
+    <editor id="COVER">
+        <range uom="25" subset="0-3" nls="COVER" />
+    </editor>
+</editors>

@@ -1,0 +1,192 @@
+
+# Controller
+ND-controller-NAME = IntelliCenter Controller
+ND-controller-ICON = GenericCtl
+CMD-ctl-QUERY-NAME = Query
+CMD-ctl-DISCOVER-NAME = Discover
+ST-ctl-ST-NAME = Connection Status
+ST-ctl-GV1-NAME = Device Count
+ST-ctl-GV2-NAME = Panel Version
+ST-ctl-ERR-NAME = Error
+
+CST-0 = Disconnected
+CST-1 = Connected
+CST-2 = Connecting
+CST-3 = Failed
+
+ICERR-0 = OK
+ICERR-1 = Failed
+ICERR-2 = Offline
+ICERR-3 = Timeout
+
+# Circuit
+ND-iccirc-NAME = IntelliCenter Circuit
+ND-iccirc-ICON = GenericSw
+ST-iccirc-ST-NAME = Status
+ST-iccirc-ERR-NAME = Error
+CMD-iccirc-DON-NAME = Turn On
+CMD-iccirc-DOF-NAME = Turn Off
+CMD-iccirc-QUERY-NAME = Query
+
+# Body
+ND-icbody-NAME = IntelliCenter Body
+ND-icbody-ICON = Irrigation
+ST-icbody-ST-NAME = Status
+ST-icbody-GV0-NAME = Last Temp
+ST-icbody-CLITEMP-NAME = Heat Setpoint
+ST-icbody-GV1-NAME = Heat Setpoint Copy
+ST-icbody-GV2-NAME = Heat Mode
+ST-icbody-GV3-NAME = Cool Setpoint
+ST-icbody-ERR-NAME = Error
+CMD-icbody-DON-NAME = Turn On
+CMD-icbody-DOF-NAME = Turn Off
+CMD-icbody-SET_HEAT-NAME = Set Heat Mode
+CMD-icbody-SET_TEMP-NAME = Set Heat Setpoint
+CMD-icbody-QUERY-NAME = Query
+
+HTMODE-0 = Off
+HTMODE-1 = Heater
+HTMODE-2 = Solar Preferred
+HTMODE-3 = Solar Only
+HTMODE-4 = UltraTemp
+HTMODE-5 = UltraTemp Preferred
+HTMODE-6 = Hybrid
+HTMODE-7 = Dual
+
+# Light
+ND-iclight-NAME = IntelliCenter Light
+ND-iclight-ICON = LightBulb
+ST-iclight-ST-NAME = Status
+ST-iclight-GV0-NAME = Light Effect
+ST-iclight-ERR-NAME = Error
+CMD-iclight-DON-NAME = Turn On
+CMD-iclight-DOF-NAME = Turn Off
+CMD-iclight-SET_EFFECT-NAME = Set Light Effect
+CMD-iclight-QUERY-NAME = Query
+
+LFX-0 = Party
+LFX-1 = Romance
+LFX-2 = Caribbean
+LFX-3 = American
+LFX-4 = Sunset
+LFX-5 = Royal
+LFX-6 = Blue
+LFX-7 = Green
+LFX-8 = Red
+LFX-9 = White
+LFX-10 = Magenta
+
+# Light show
+ND-icshow-NAME = IntelliCenter Light Show
+ND-icshow-ICON = LightBulb
+ST-icshow-ST-NAME = Status
+ST-icshow-GV0-NAME = Show Effect
+ST-icshow-ERR-NAME = Error
+CMD-icshow-DON-NAME = Turn On
+CMD-icshow-DOF-NAME = Turn Off
+CMD-icshow-SET_SHOW-NAME = Set Show
+CMD-icshow-QUERY-NAME = Query
+
+# Pump
+ND-icpump-NAME = IntelliCenter Pump
+ND-icpump-ICON = Irrigation
+ST-icpump-ST-NAME = Status
+ST-icpump-CPW-NAME = Power
+ST-icpump-GV0-NAME = Speed RPM
+ST-icpump-GV1-NAME = Flow GPM
+ST-icpump-ERR-NAME = Error
+CMD-icpump-QUERY-NAME = Query
+
+# Pump circuit
+ND-icpmpcirc-NAME = IntelliCenter Pump Circuit
+ND-icpmpcirc-ICON = Irrigation
+ST-icpmpcirc-GV0-NAME = Speed Mode
+ST-icpmpcirc-GV1-NAME = RPM Setpoint
+ST-icpmpcirc-GV2-NAME = GPM Setpoint
+ST-icpmpcirc-ERR-NAME = Error
+CMD-icpmpcirc-SET_SPEED-NAME = Set RPM
+CMD-icpmpcirc-SET_FLOW-NAME = Set GPM
+CMD-icpmpcirc-QUERY-NAME = Query
+
+PMPSEL-0 = RPM
+PMPSEL-1 = GPM
+
+# Chemistry
+ND-icchem-NAME = IntelliCenter Chemistry
+ND-icchem-ICON = Irrigation
+ST-icchem-GV0-NAME = pH
+ST-icchem-GV1-NAME = ORP
+ST-icchem-GV2-NAME = pH Tank
+ST-icchem-GV3-NAME = ORP Tank
+ST-icchem-GV4-NAME = pH Setpoint
+ST-icchem-GV5-NAME = ORP Setpoint
+ST-icchem-GV6-NAME = Salt
+ST-icchem-ERR-NAME = Error
+CMD-icchem-SET_PH-NAME = Set pH Setpoint
+CMD-icchem-SET_ORP-NAME = Set ORP Setpoint
+CMD-icchem-QUERY-NAME = Query
+
+# Heater
+ND-icheat-NAME = IntelliCenter Heater
+ND-icheat-ICON = Irrigation
+ST-icheat-ST-NAME = Running
+ST-icheat-GV0-NAME = Heat Mode
+ST-icheat-ERR-NAME = Error
+CMD-icheat-SET_MODE-NAME = Set Heat Mode
+CMD-icheat-QUERY-NAME = Query
+
+# Climate
+ND-icclimate-NAME = IntelliCenter Heat Pump
+ND-icclimate-ICON = Irrigation
+ST-icclimate-ST-NAME = Status
+ST-icclimate-CLITEMP-NAME = Setpoint
+ST-icclimate-GV0-NAME = Climate Mode
+ST-icclimate-ERR-NAME = Error
+CMD-icclimate-SET_MODE-NAME = Set Mode
+CMD-icclimate-SET_TEMP-NAME = Set Setpoint
+CMD-icclimate-QUERY-NAME = Query
+
+CLIMP-0 = Off
+CLIMP-1 = Heat
+CLIMP-2 = Cool
+CLIMP-3 = Auto
+
+# Sensor
+ND-icsense-NAME = IntelliCenter Sensor
+ND-icsense-ICON = Irrigation
+ST-icsense-GV0-NAME = Temperature
+ST-icsense-ERR-NAME = Error
+CMD-icsense-QUERY-NAME = Query
+
+# Cover
+ND-iccover-NAME = IntelliCenter Cover
+ND-iccover-ICON = Irrigation
+ST-iccover-ST-NAME = Cover Position
+ST-iccover-ERR-NAME = Error
+CMD-iccover-OPEN-NAME = Open
+CMD-iccover-CLOSE-NAME = Close
+CMD-iccover-STOP-NAME = Stop
+CMD-iccover-QUERY-NAME = Query
+
+COVER-0 = Closed
+COVER-1 = Open
+COVER-2 = Stopped
+COVER-3 = Moving
+
+# Schedule
+ND-icsched-NAME = IntelliCenter Schedule
+ND-icsched-ICON = Irrigation
+ST-icsched-ST-NAME = Active
+ST-icsched-ERR-NAME = Error
+CMD-icsched-QUERY-NAME = Query
+
+# System
+ND-icsystem-NAME = IntelliCenter System
+ND-icsystem-ICON = GenericCtl
+ST-icsystem-ST-NAME = Vacation Mode
+ST-icsystem-GV0-NAME = Freeze Protection
+ST-icsystem-GV1-NAME = Firmware Version
+ST-icsystem-GV2-NAME = System Mode
+ST-icsystem-ERR-NAME = Error
+CMD-icsystem-SET_VACATION-NAME = Set Vacation Mode
+CMD-icsystem-QUERY-NAME = Query

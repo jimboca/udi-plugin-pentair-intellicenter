@@ -1,0 +1,5 @@
+udi_interface >= 3.3.14
+markdown2
+websockets >= 15.0
+zeroconf >= 0.136.2
+pyintellicenter == 0.5.1

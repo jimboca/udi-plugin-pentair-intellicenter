@@ -1,0 +1,271 @@
+<nodeDefs>
+    <nodeDef id="controller" nls="ctl">
+        <editors />
+        <sts>
+            <st id="ST" editor="cst" />
+            <st id="GV1" editor="COUNT" />
+            <st id="GV2" editor="COUNT" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="QUERY" />
+                <cmd id="DISCOVER" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="iccirc" nls="iccirc">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="DON" />
+                <cmd id="DOF" />
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icbody" nls="icbody">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="GV0" editor="TEMP_F" />
+            <st id="CLITEMP" editor="TEMP_F" />
+            <st id="GV1" editor="TEMP_F" />
+            <st id="GV2" editor="HTMODE" />
+            <st id="GV3" editor="TEMP_F" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="DON" />
+                <cmd id="DOF" />
+                <cmd id="SET_HEAT">
+                    <p id="" editor="HTMODE" init="GV2" />
+                </cmd>
+                <cmd id="SET_TEMP">
+                    <p id="" editor="TEMP_F" init="CLITEMP" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="iclight" nls="iclight">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="GV0" editor="LFX" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="DON" />
+                <cmd id="DOF" />
+                <cmd id="SET_EFFECT">
+                    <p id="" editor="LFX" init="GV0" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icshow" nls="icshow">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="GV0" editor="LFX" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="DON" />
+                <cmd id="DOF" />
+                <cmd id="SET_SHOW">
+                    <p id="" editor="LFX" init="GV0" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icpump" nls="icpump">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="CPW" editor="watts" />
+            <st id="GV0" editor="RPM" />
+            <st id="GV1" editor="GPM" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icpmpcirc" nls="icpmpcirc">
+        <editors />
+        <sts>
+            <st id="GV0" editor="PMPSEL" />
+            <st id="GV1" editor="RPM" />
+            <st id="GV2" editor="GPM" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="SET_SPEED">
+                    <p id="" editor="RPM" init="GV1" />
+                </cmd>
+                <cmd id="SET_FLOW">
+                    <p id="" editor="GPM" init="GV2" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icchem" nls="icchem">
+        <editors />
+        <sts>
+            <st id="GV0" editor="PH" />
+            <st id="GV1" editor="COUNT" />
+            <st id="GV2" editor="COUNT" />
+            <st id="GV3" editor="COUNT" />
+            <st id="GV4" editor="PH" />
+            <st id="GV5" editor="COUNT" />
+            <st id="GV6" editor="COUNT" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="SET_PH">
+                    <p id="" editor="PH" init="GV4" />
+                </cmd>
+                <cmd id="SET_ORP">
+                    <p id="" editor="COUNT" init="GV5" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icheat" nls="icheat">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="GV0" editor="HTMODE" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="SET_MODE">
+                    <p id="" editor="HTMODE" init="GV0" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icclimate" nls="icclimate">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="CLITEMP" editor="TEMP_F" />
+            <st id="GV0" editor="CLIMP" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="SET_MODE">
+                    <p id="" editor="CLIMP" init="GV0" />
+                </cmd>
+                <cmd id="SET_TEMP">
+                    <p id="" editor="TEMP_F" init="CLITEMP" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icsense" nls="icsense">
+        <editors />
+        <sts>
+            <st id="GV0" editor="TEMP_F" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="iccover" nls="iccover">
+        <editors />
+        <sts>
+            <st id="ST" editor="COVER" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="OPEN" />
+                <cmd id="CLOSE" />
+                <cmd id="STOP" />
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icsched" nls="icsched">
+        <editors />
+        <sts>
+            <st id="ST" editor="onoff" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+
+    <nodeDef id="icsystem" nls="icsystem">
+        <editors />
+        <sts>
+            <st id="ST" editor="bool" />
+            <st id="GV0" editor="bool" />
+            <st id="GV1" editor="COUNT" />
+            <st id="GV2" editor="COUNT" />
+            <st id="ERR" editor="icerr" />
+        </sts>
+        <cmds>
+            <sends />
+            <accepts>
+                <cmd id="SET_VACATION">
+                    <p id="" editor="bool" init="ST" />
+                </cmd>
+                <cmd id="QUERY" />
+            </accepts>
+        </cmds>
+    </nodeDef>
+</nodeDefs>

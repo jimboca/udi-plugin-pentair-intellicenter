@@ -1,0 +1,33 @@
+{
+    "name": "PentairIntelliCenter",
+    "docs": "https://github.com/jimboca/udi-plugin-pentair-intellicenter",
+    "type": "python3",
+    "executable": "main.py",
+    "install": "install.sh",
+    "description": "Control Pentair IntelliCenter pool systems over the local network",
+    "notice": "Requires Python 3.12+ and LAN access to IntelliCenter TCP 6681. Set host to the panel IP, or leave auto_discover enabled.",
+    "logLevel": "INFO",
+    "shortPoll": "60",
+    "longPoll": "600",
+    "discover": true,
+    "customParams": {
+        "host": "192.168.1.100",
+        "transport": "tcp",
+        "auto_discover": true,
+        "keepalive_interval": 90,
+        "reconnect_delay": 30,
+        "enable_schedules": false,
+        "change_node_names": true
+    },
+    "profile_version": "0.1.0",
+    "credits": [
+        {
+            "title": "Pentair IntelliCenter Node Server",
+            "author": "Universal Devices",
+            "version": "0.2.0",
+            "date": "December 2026",
+            "source": "https://github.com/jimboca/udi-plugin-pentair-intellicenter",
+            "license": "https://github.com/jimboca/udi-plugin-pentair-intellicenter/LICENSE"
+        }
+    ]
+}
